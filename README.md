@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi, I'm Braden Zilem 👋
 
-<!--
-**bradenzilem/bradenzilem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Supply Chain Planner in Hutto, TX | ASCM Supply Chain Planning Certificate | Pursuing CPIM
 
-Here are some ideas to get you started:
+🔗 [Linktree](https://linktr.ee/BradenZilem) · [Medium](https://medium.com/@braden.zilem/building-a-supply-chain-career-without-a-degree-b24bb414fb2f)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Recent Articles, Presentations & Credentials
+
+- Substack — [Why I'm Betting on Certifications to Grow in Supply Chain](https://bradenzilem.substack.com/p/why-im-betting-on-certifications)
+- WordPress — [What Supply Chain Planning Looks Like Day to Day](https://bradenzilem.wordpress.com/2026/12/24/what-supply-chain-planning-looks-like-day-to-day/)
+- SlideShare Presentation — [Inside the Texas Semiconductor Supply Chain](https://www.slideshare.net/slideshow/inside-the-texas-semiconductor-supply-chain-braden-zilem/289675714)
+- SlideShare Infographic — [From Quartz to Tested Chip](https://www.slideshare.net/slideshow/from-quartz-to-tested-chip-the-semiconductor-supply-chain-and-texas/289675728)
+- SlideShare Document — [Planning for Silicon: Texas Semiconductor Brief](https://www.slideshare.net/slideshow/planning-for-silicon-how-texas-s-semiconductor-boom-is-reshaping-supply-chain-operations/289675731)
+- Reddit — [A little about Braden Zilem](https://www.reddit.com/user/BradenZilem/comments/1ysti18/a_little_about_braden_zilem/)
+- Credly — [ASCM Supply Chain Planning Certificate](https://www.credly.com/badges/049ad25e-081f-4fbe-9ac3-1cbe6d316b30)
+
+
+
+
+
+
+
+
+
+
+

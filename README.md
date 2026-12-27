@@ -17,3 +17,4 @@ Supply Chain Planner in Hutto, TX | ASCM Supply Chain Planning Certificate | Pur
 - Credly — [ASCM Supply Chain Planning Certificate](https://www.credly.com/badges/049ad25e-081f-4fbe-9ac3-1cbe6d316b30)
 - GitHub — [Supply Chain Planning Study Notes](https://github.com/bradenzilem/supply-chain-planning-notes)
 - SlideShare — [CPIM Inventory & Demand Planning Cheat Sheet](https://www.slideshare.net/slideshow/inventory-demand-planning-fundamentals-a-practical-cpim-study-reference-braden-zilem/289676616)
+- [Braden Zilem on Pinterest](https://www.pinterest.com/bradenzilem/)

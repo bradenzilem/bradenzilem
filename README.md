@@ -15,16 +15,5 @@ Supply Chain Planner in Hutto, TX | ASCM Supply Chain Planning Certificate | Pur
 - SlideShare Document — [Planning for Silicon: Texas Semiconductor Brief](https://www.slideshare.net/slideshow/planning-for-silicon-how-texas-s-semiconductor-boom-is-reshaping-supply-chain-operations/289675731)
 - Reddit — [A little about Braden Zilem](https://www.reddit.com/user/BradenZilem/comments/1ysti18/a_little_about_braden_zilem/)
 - Credly — [ASCM Supply Chain Planning Certificate](https://www.credly.com/badges/049ad25e-081f-4fbe-9ac3-1cbe6d316b30)
-
-
-
-
-
-
-
-
-
-
-
-
-
+- GitHub — [Supply Chain Planning Study Notes](https://github.com/bradenzilem/supply-chain-planning-notes)
+- SlideShare — [CPIM Inventory & Demand Planning Cheat Sheet](https://www.slideshare.net/slideshow/inventory-demand-planning-fundamentals-a-practical-cpim-study-reference-braden-zilem/289676616)
